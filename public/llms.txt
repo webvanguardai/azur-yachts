@@ -1,0 +1,24 @@
+# Azur Yachts — Luxury Yacht Charter Dubai
+
+## About
+Azur Yachts is a premium yacht charter service operating from Dubai Marina. We offer private sunset cruises, corporate events, private parties, and overnight stays on luxury yachts ranging from 55ft to 95ft.
+
+## Services
+- Private Yacht Charter (55ft, 72ft, 95ft vessels)
+- Sunset Cruises
+- Corporate Events & Team Building
+- Private Parties & Celebrations
+- Overnight Stays
+
+## Location
+Dubai Marina, Dubai, UAE
+
+## Contact
+- WhatsApp: +971 58 532 4519
+- Email: hello@webvanguard.co
+- Website: https://azur-yachts.vercel.app
+
+## Pricing
+- From AED 1,200/hour (55ft yacht)
+- From AED 2,500/hour (72ft yacht)
+- From AED 5,000/hour (95ft yacht)
